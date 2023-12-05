@@ -2,6 +2,7 @@
 ## Risk Table
 
 |RISK|PROBABILITY|IMPACT|RMMM|
+| :---------|:--------- |:---------|:---------|
 |Classmate quitting the course|60%|2|Avoid parallel interdependencies in the same sprint|
 |Weather API Down|50%|3|Implement a safe display for when the pulled data is null or 502 status code|
 |Mongodb cluster not available|10%|1|Setup proper redundancy within the cluster|
